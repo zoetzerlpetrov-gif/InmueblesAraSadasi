@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-23T23:04:46Z",
+  "generated": "2026-12-01T00:40:15Z",
   "source": "sadasi.com + ara.com.mx",
   "note": "Precios en MXN. precio_min es el precio base más bajo. null = sin precio publicado.",
   "developments": [
@@ -1669,7 +1669,7 @@
       "state": "Hidalgo",
       "lat": 19.83,
       "lon": -98.98,
-      "precio_min": 890000,
+      "precio_min": 809000,
       "precio_max": 1400000,
       "modelos": [],
       "url": "https://ara.com.mx/informacion/hidalgo"
